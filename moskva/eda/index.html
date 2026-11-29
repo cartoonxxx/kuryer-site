@@ -265,7 +265,7 @@ h2,h3{scroll-margin-top:60px}
     <li><a href="#faq">Частые вопросы.</a></li>
   </ul>
 
-   <h2 id="calc">Честный калькулятор дохода курьера</h2>
+  <h2 id="calc">Честный калькулятор дохода курьера</h2>
   <div class="calc">
     <label for="tr">Транспорт</label>
     <select id="tr">
@@ -278,7 +278,7 @@ h2,h3{scroll-margin-top:60px}
     <input type="range" id="days" min="1" max="7" value="7" step="1">
     <label for="hours">Часов в день: <span class="val" id="hoursVal">12</span></label>
     <input type="range" id="hours" min="1" max="12" value="12" step="1">
-    <p class="res"><span>Ваш доход:</span> <span id="out">0 ₽</span> <span>в месяц (примерный расчет зарплаты)</span></p>
+    <p class="res"><span>Ваш доход:</span> <span id="out">0 ₽</span> <small>в месяц (примерный расчет зарплаты)</small></p>
   </div>
 
   <button class="cta js-ref">Стать курьером в Яндекс Еде</button>
@@ -438,14 +438,17 @@ h2,h3{scroll-margin-top:60px}
 </footer>
 
 <script>
-var TR={foot:222,velo:395,evelo:550,auto:715};
+var TR={foot:220,velo:385,evelo:550,auto:687.5};
 function calc(){
   var d=parseInt(document.getElementById('days').value)||0,
       h=parseInt(document.getElementById('hours').value)||0,
       r=TR[document.getElementById('tr').value];
   document.getElementById('daysVal').textContent=d;
   document.getElementById('hoursVal').textContent=h;
-  var m=Math.round(d*h*r*4.33/1000)*1000;
+  var m=d*h*r*4.33;                 // доход за месяц, без преждевременного округления
+  if(m>=10000)      m=Math.round(m/1000)*1000;   // 12 345 → 12 000
+  else if(m>=1000)  m=Math.round(m/100)*100;     // 1 909  → 1 900
+  else              m=Math.round(m/10)*10;       // 909    → 910
   document.getElementById('out').textContent=m.toLocaleString('ru-RU')+' ₽';
 }
 ['days','hours','tr'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);document.getElementById(id).addEventListener('change',calc);});
