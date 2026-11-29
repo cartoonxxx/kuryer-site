@@ -38,7 +38,8 @@
 body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
 .wrap{max-width:960px;margin:0 auto;padding:0 16px}
 header{border-bottom:1px solid var(--line);padding:16px 0}
-.brand{font-weight:700;font-size:20px}
+.brand-row{display:flex;align-items:center;gap:10px}
+.logo{height:24px;width:auto;display:block}
 .slogan{color:var(--muted);font-size:14px}
 .hero{padding:40px 0 28px}
 h1{font-size:clamp(26px,5vw,40px);line-height:1.2;margin-bottom:12px}
@@ -94,10 +95,16 @@ footer a{color:var(--accent)}
 <body>
 <header>
   <div class="wrap">
-    <div class="brand">Курьерский центр</div>
-    <div class="slogan">Работа курьером в одном месте</div>
+    <div class="brand-row">
+      <img src="/logo.png" alt="Курьерский центр" class="logo">
+      <div>
+        <div class="brand">Курьерский центр</div>
+        <div class="slogan">Работа курьером в одном месте</div>
+      </div>
+    </div>
   </div>
 </header>
+
 
 <div class="wrap">
   <section class="hero">
@@ -250,4 +257,3 @@ footer a{color:var(--accent)}
 <script src="/city.js" defer></script>
 </body>
 </html>
-
