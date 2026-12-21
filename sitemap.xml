@@ -126,17 +126,17 @@
     </image:image>
     <image:image>
       <image:loc>https://www.couriercenter.ru/moskva/eda/img/dohod_kurera_v_moskve_za_mesyats.webp</image:loc>
-      <image:title>Доход курьера Яндекс Еда за месяц</image:title>
+      <image:title>Доход курьера Яндекс Еда в Москве за месяц</image:title>
       <image:geo_location>Москва</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>https://www.couriercenter.ru/moskva/eda/img/zarabotok_kurera_v_moskve_za_mesyats.webp</image:loc>
-      <image:title>Заработок курьера Яндекс Еда за месяц</image:title>
+      <image:title>Заработок курьера Яндекс Еда в Москве за месяц</image:title>
       <image:geo_location>Москва</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>https://www.couriercenter.ru/moskva/eda/img/zarplata_kurera_v_moskve_za_mesyats.webp</image:loc>
-      <image:title>Зарплата курьера Яндекс Еда за месяц</image:title>
+      <image:title>Зарплата курьера Яндекс Еда в Москве за месяц</image:title>
       <image:geo_location>Москва</image:geo_location>
     </image:image>
   </url>
