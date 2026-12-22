@@ -5,6 +5,8 @@ Disallow: /*?from=
 Disallow: /*?yclid=
 Disallow: /*?gclid=
 Disallow: /*?openstat=
+Disallow: /*/index.html
+Disallow: /index.html
 Allow: /favicon-32.png
 Allow: /apple-touch-icon.png
 
@@ -14,6 +16,8 @@ Disallow: /*?utm_
 Disallow: /*?from=
 Disallow: /*?yclid=
 Disallow: /*?openstat=
+Disallow: /*/index.html
+Disallow: /index.html
 
 Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&from&yclid&gclid&openstat
 
@@ -24,6 +28,8 @@ Disallow: /*?from=
 Disallow: /*?yclid=
 Disallow: /*?gclid=
 Disallow: /*?openstat=
+Disallow: /*/index.html
+Disallow: /index.html
 
 User-agent: Googlebot-Image
 Allow: /
