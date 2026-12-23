@@ -157,6 +157,16 @@
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.couriercenter.ru/moskva/magnit/img/rabota_kurierom_magnit_dostavki_v_moskve.webp</image:loc>
+      <image:title>Работа курьером Магнит в Москве</image:title>
+      <image:geo_location>Москва</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.couriercenter.ru/moskva/magnit/img/stat_kurierom_magnit_dostavki_v_moskve.webp</image:loc>
+      <image:title>Стать курьером Магнит Доставки в Москве</image:title>
+      <image:geo_location>Москва</image:geo_location>
+    </image:image>
   </url>
   <url>
     <loc>https://www.couriercenter.ru/moskva/x5/</loc>
