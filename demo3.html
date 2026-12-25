@@ -212,8 +212,70 @@ th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #E3E7EC}
 th{background:#F0F3F6;font-weight:600;font-size:14px}
 tr:last-child td{border-bottom:none}
 td b{font-weight:600}
-@media(max-width:600px){
-  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width: 640px) {
+  table.salary-table,
+  table.salary-table tbody,
+  table.salary-table tr,
+  table.salary-table th,
+  table.salary-table td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+  }
+
+  table.salary-table {
+    background: transparent;
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  table.salary-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  table.salary-table tbody tr {
+    margin-bottom: 12px;
+    padding: 12px 14px;
+    background: #fff;
+    border: 1px solid #E3E7EC;
+    border-radius: 12px;
+  }
+
+  table.salary-table tbody th {
+    background: transparent;
+    color: #1A1D21;
+    font-size: 16px;
+    padding: 0 0 8px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #E3E7EC;
+  }
+
+  table.salary-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 6px 0;
+    border-bottom: none;
+    text-align: right;
+  }
+
+  table.salary-table tbody td::before {
+    content: attr(data-label);
+    color: #6B7280;
+    font-weight: 400;
+    text-align: left;
+  }
 }
 ul.list{padding-left:20px}
 ul.list li{margin-bottom:6px}
